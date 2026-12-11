@@ -1,0 +1,12 @@
+[
+ {"q": "What breaks if I change apply_discount?", "expect": ["line_total", "subtotal"]},
+ {"q": "What breaks if I change add_tax?", "expect": ["total", "create_invoice", "checkout"]},
+ {"q": "Who calls line_total?", "expect": ["subtotal"]},
+ {"q": "Who calls create_invoice?", "expect": ["checkout"]},
+ {"q": "Which file defines checkout?", "expect": ["api.py"]},
+ {"q": "Which file defines add_tax?", "expect": ["pricing.py"]},
+ {"q": "What tax multiplier does add_tax use?", "expect": ["1.18"]},
+ {"q": "Which class has the subtotal method?", "expect": ["Invoice"]},
+ {"q": "Which functions are affected if subtotal changes?", "expect": ["total", "create_invoice", "checkout"]},
+ {"q": "Is there a function called send_email?", "expect": ["not"]}
+]
